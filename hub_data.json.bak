@@ -1,0 +1,3051 @@
+{
+  "meta": {
+    "importedFrom": "https://github.com/dhamaniasad/awesome-postgres",
+    "importedLicense": "CC0-1.0 (public domain dedication, verified Dec 2026)",
+    "importedDate": "2026-12-06",
+    "note": "Full catalogue imported directly by parsing the README source. Status \"unverified\" means maintenance/freshness has not been individually re-checked yet; verification is an ongoing pass, not yet complete."
+  },
+  "categories": [
+    {
+      "id": "ai-vector-gap",
+      "name": "AI / Vector Search",
+      "blurb": "Not currently in awesome-postgres as of Dec 2026 \u2014 added here after direct verification. A real gap worth flagging back upstream too.",
+      "source": "independently verified, Dec 2026",
+      "tools": [
+        {
+          "name": "pgvector",
+          "url": "https://github.com/pgvector/pgvector",
+          "desc": "The extension that put Postgres on the map for RAG/embeddings; HNSW + IVFFlat indexes. Not listed as its own entry in awesome-postgres.",
+          "roles": [
+            "app-dev",
+            "data-eng"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgvectorscale",
+          "url": "https://github.com/timescale/pgvectorscale",
+          "desc": "Timescale/Tiger Data's add-on for larger-scale ANN search (StreamingDiskANN) on top of pgvector.",
+          "roles": [
+            "data-eng"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgai",
+          "url": "https://github.com/timescale/pgai",
+          "desc": "Call embedding/generation models from inside Postgres; includes the pgai Vectorizer for auto-syncing embeddings.",
+          "roles": [
+            "app-dev",
+            "data-eng"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pg_duckdb",
+          "url": "https://github.com/duckdb/pg_duckdb",
+          "desc": "Embeds DuckDB's analytical engine inside Postgres for fast OLAP on top of OLTP data.",
+          "roles": [
+            "data-eng"
+          ],
+          "status": "active",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "high-availability",
+      "name": "High-Availability",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "autobase",
+          "url": "https://github.com/vitabaks/autobase",
+          "desc": "Autobase for PostgreSQL\u00ae is an open-source DBaaS that automates the deployment and management of highly available PostgreSQL clusters.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "BDR",
+          "url": "https://github.com/2ndQuadrant/bdr",
+          "desc": "BiDirectional Replication - a multimaster replication system for PostgreSQL",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Patroni",
+          "url": "https://github.com/zalando/patroni",
+          "desc": "Template for PostgreSQL HA with ZooKeeper or etcd.",
+          "roles": [
+            "dba",
+            "sre"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "Spock",
+          "url": "https://github.com/pgEdge/spock",
+          "desc": "100% open-source logical multi-master PostgreSQL replication.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Stolon",
+          "url": "https://github.com/sorintlab/stolon",
+          "desc": "PostgreSQL HA based on Consul or etcd, with Kubernetes integration.",
+          "roles": [
+            "sre"
+          ],
+          "status": "check",
+          "subcat": null
+        },
+        {
+          "name": "pglookout",
+          "url": "https://github.com/aiven/pglookout",
+          "desc": "Replication monitoring and failover daemon.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "repmgr",
+          "url": "https://github.com/2ndQuadrant/repmgr",
+          "desc": "Open-source tool suite to manage replication and failover in a cluster of PostgreSQL servers.",
+          "roles": [
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "Slony-I",
+          "url": "https://slony.info/",
+          "desc": "\"Master to multiple slaves\" replication system with cascading and failover.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PAF",
+          "url": "https://github.com/ClusterLabs/PAF",
+          "desc": "PostgreSQL Automatic Failover: High-Availibility for Postgres, based on Pacemaker and Corosync.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "SkyTools",
+          "url": "https://github.com/pgq/skytools-legacy",
+          "desc": "Replication tools, including PgQ, a queuing system, and Londiste, a replication system a bit simpler to manage than Slony.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_auto_failover",
+          "url": "https://github.com/citusdata/pg_auto_failover",
+          "desc": "Postgres extension and service for automated failover and high-availability.",
+          "roles": [
+            "dba",
+            "sre"
+          ],
+          "status": "check",
+          "subcat": null
+        },
+        {
+          "name": "pgrwl",
+          "url": "https://github.com/hashmap-kz/pgrwl",
+          "desc": "Stream write-ahead logs (WAL) from a PostgreSQL server in real time. A drop-in, container-friendly alternative to pg_receivewal.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg-status",
+          "url": "https://github.com/krylosov-aa/pg-status",
+          "desc": "A microservice that provides HTTP endpoints for instantly retrieving the current master host or a replica that meets various criteria.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "backups",
+      "name": "Backups",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "Barman",
+          "url": "https://www.pgbarman.org/index.html",
+          "desc": "Backup and Recovery Manager for PostgreSQL by 2ndQuadrant.",
+          "roles": [
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "Databasus",
+          "url": "https://databasus.com",
+          "desc": "tool for scheduled PostgreSQL backups via web UI with external storages (local, S3, FTP, Google Drive, etc.), notifications (webhook, Discord, Slack, etc.) and team management.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "OmniPITR",
+          "url": "https://github.com/omniti-labs/omnipitr",
+          "desc": "Advanced WAL File Management Tools for PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_probackup",
+          "url": "https://github.com/postgrespro/pg_probackup",
+          "desc": "A fork of pg\\_arman, improved by @PostgresPro, supports incremental backups, backups from replica, multithreaded backup and restore, and anonymous backup without archive command.",
+          "roles": [
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgBackRest",
+          "url": "https://pgbackrest.org/",
+          "desc": "Reliable PostgreSQL Backup & Restore.",
+          "roles": [
+            "dba",
+            "sre"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgbackweb",
+          "url": "https://github.com/eduardolat/pgbackweb",
+          "desc": "A Complete Docker-based Postgres backup and maintenance tool with Web UI.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_back",
+          "url": "https://github.com/orgrim/pg_back/",
+          "desc": "pg\\_back is a simple backup script",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pghoard",
+          "url": "https://github.com/aiven/pghoard",
+          "desc": "Backup and restore tool for cloud object stores (AWS S3, Azure, Google Cloud, OpenStack Swift).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Portabase",
+          "url": "https://portabase.io/",
+          "desc": "Agent-based platform for logical PostgreSQL backups and restores with decentralized execution and centralized orchestration. ([Source Code](https://github.com/Portabase/portabase))",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "postgres-backup-oss",
+          "url": "https://github.com/isaced/postgres-backup-oss",
+          "desc": "A handy Docker container to periodically backup PostgreSQL to Alibaba Cloud Object Storage Service (OSS)",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "wal-e",
+          "url": "https://github.com/wal-e/wal-e",
+          "desc": "Simple Continuous Archiving for PostgreSQL to S3, Azure, or Swift by Heroku.",
+          "roles": [
+            "dba"
+          ],
+          "status": "legacy",
+          "subcat": null
+        },
+        {
+          "name": "wal-g",
+          "url": "https://github.com/wal-g/wal-g",
+          "desc": "The successor of WAL-E rewritten in Go. Currently supports cloud object storage services by AWS (S3), Google Cloud (GCS), Azure, as well as OpenStack Swift, MinIO, and file system storages. Supports block-level incremental backups, offloading backup tasks to a standby server, provides parallelization and throttling options. In addition to Postgres, WAL-G can be used for MySQL and MongoDB databases.",
+          "roles": [
+            "dba",
+            "sre"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pitrery",
+          "url": "https://dalibo.github.io/pitrery/",
+          "desc": "pitrery is a set of Bash scripts to manage Point In Time Recovery (PITR) backups for PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgbackup-sidecar",
+          "url": "https://github.com/Musab520/pgbackup-sidecar",
+          "desc": "`pgbackup-sidecar` is a lightweight Docker sidecar container designed to automate regular backups of a PostgreSQL database using `pg_dump`, `cron`, and bash scripts while also sending output to a webhook.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg-backups-to-s3",
+          "url": "https://github.com/Saicheg/pg-backups-to-s3",
+          "desc": "Docker-first solution on top of pg_dump with support for environment-based configuration for scheduled PostgreSQL backups with optional compression, GPG encryption, webhooks, automatic upload to Amazon S3.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "restoredrill",
+          "url": "https://github.com/ahmadpiran/restoredrill",
+          "desc": "CLI that restores your PostgreSQL backup into a disposable Docker container and verifies it actually works, producing a JSON report built for SOC 2 / ISO 27001 evidence.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "gui",
+      "name": "GUI",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "1bench",
+          "url": "https://1bench.dev/postgresql",
+          "desc": "Native cross-platform GUI with first-class Postgres support alongside Redis, Elasticsearch, ClickHouse, Qdrant, and more (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Adminer",
+          "url": "https://www.adminer.org/",
+          "desc": "Full-featured database management tool written in PHP.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "AI for Database",
+          "url": "https://aifordatabase.com",
+          "desc": "Chat with your PostgreSQL database in natural language. No SQL needed \u2014 get instant insights, build self-refreshing dashboards, and trigger automated workflows based on database changes. (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Beekeeper Studio",
+          "url": "https://www.beekeeperstudio.io",
+          "desc": "Free and open source SQL client with a modern UI and great Postgres support. Cross platform.",
+          "roles": [
+            "app-dev",
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "Bytebase",
+          "url": "https://www.bytebase.com",
+          "desc": "Database DevSecOps solution for Developer, Security, DBA, and Platform Engineering teams.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Chartbrew",
+          "url": "https://chartbrew.com",
+          "desc": "Create live dashboards, charts, and client reports from PostgreSQL data. Features a query tool that works with SQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Count",
+          "url": "https://count.co/",
+          "desc": "Web-based analytics platform with a notebook interface which connects to PostgreSQL (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "DataGrip",
+          "url": "https://www.jetbrains.com/datagrip/",
+          "desc": "IDE with advanced tool sets and good cross-platform experience (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Dekart",
+          "url": "https://github.com/dekart-xyz/dekart",
+          "desc": "Open-source platform to turn PostGIS queries into shareable interactive maps.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Datazenit",
+          "url": "https://datazenit.com/",
+          "desc": "Web-based PostgreSQL GUI (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "DataRow",
+          "url": "https://www.datarow.com/",
+          "desc": "Cross-platform SQL Client for Amazon Redshift: Simple, Effortless, Extensible.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "DBConvert Streams",
+          "url": "https://streams.dbconvert.com/",
+          "desc": "Database IDE with migration, federated SQL, and CDC replication for PostgreSQL, MySQL, files, and S3-compatible storage. (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "DBeaver",
+          "url": "https://dbeaver.io/",
+          "desc": "Universal Database Manager with excellent support for PostgreSQL.",
+          "roles": [
+            "dba",
+            "app-dev",
+            "data-eng"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "dbForge Edge",
+          "url": "https://www.devart.com/dbforge/edge/",
+          "desc": "All-in-one multidatabase solution supporting PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, and a wide range of related cloud services (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "DbVisualizer",
+          "url": "http://www.dbvis.com",
+          "desc": "Cross-platform database client for developers, DBAs, and analysts (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Holistics",
+          "url": "https://www.holistics.io/",
+          "desc": "Online cross platform database management tool and SQL query reporting GUI with strong PostgreSQL support (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "JackDB",
+          "url": "https://www.jackdb.com/",
+          "desc": "Web-based SQL query interface (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Luna Modeler",
+          "url": "http://www.datensen.com",
+          "desc": "Cross-platform desktop data modeling tool (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Mathesar",
+          "url": "https://mathesar.org/",
+          "desc": "Web application providing an intuitive user experience to databases.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Metabase",
+          "url": "https://www.metabase.com/",
+          "desc": "Simple dashboards, charts and query tool for PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Mongrel",
+          "url": "https://www.visorcraft.com/postgresql",
+          "desc": "Cross-platform PostgreSQL GUI with typed SQL, EXPLAIN (TEXT/JSON/XML/YAML), roles and grants, pgvector workflows, backups, and migrations (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Numeracy",
+          "url": "https://numeracy.co/",
+          "desc": "Fast SQL editor with charts and dashboards for PostgreSQL (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "OrcaQ",
+          "url": "https://github.com/cin12211/orca-q",
+          "desc": "A modern, open-source database editor for PostgreSQL, MySQL, Redis, and more. Features an AI assistant, ERD visualizer, schema diff, and visual role management.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgAdmin",
+          "url": "https://www.pgadmin.org/",
+          "desc": "PostgreSQL Administration and Management GUI.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgMagic\ud83e\ude84",
+          "url": "https://pgmagic.app/?ref=awesomepostgres",
+          "desc": "Chat to Postgres in Natural Language (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PgManage",
+          "url": "https://github.com/commandprompt/pgmanage",
+          "desc": "A modern multi-platform Postgres-centric database client/administration tool.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgModeler",
+          "url": "https://pgmodeler.io/",
+          "desc": "pgModeler is an open-source PostgreSQL Database Modeler.",
+          "roles": [
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "PgStudio",
+          "url": "https://github.com/dev-asterix/PgStudio",
+          "desc": "Open-source VS Code / Open VSX extension for PostgreSQL management with SQL notebooks, AI assistant, Easy to use code snippets and Full-fledged DBMS with real-time monitoring dashboard.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgweb",
+          "url": "https://github.com/sosedoff/pgweb",
+          "desc": "Web-based PostgreSQL database browser written in Go.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "phpPgAdmin",
+          "url": "https://github.com/phppgadmin/phppgadmin",
+          "desc": "The Premier Web Based Administration Tool for PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Postbird",
+          "url": "https://github.com/Paxa/postbird",
+          "desc": "PostgreSQL Client for macOS.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PostgresCompare",
+          "url": "https://www.postgrescompare.com",
+          "desc": "Cross-platform database comparison and deployment tool (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Postico",
+          "url": "https://eggerapps.at/postico/",
+          "desc": "Modern PostgreSQL Client for macOS (Commercial Software).",
+          "roles": [
+            "app-dev"
+          ],
+          "status": "check",
+          "subcat": null
+        },
+        {
+          "name": "QueryGlow",
+          "url": "https://queryglow.com/",
+          "desc": "Self-hosted, web-based database GUI with AI SQL generation, EXPLAIN visualizer, and schema-aware autocomplete (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PSequel",
+          "url": "http://www.psequel.com/",
+          "desc": "Clean and simple interface to perform common PostgreSQL tasks quickly (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Redash",
+          "url": "https://github.com/getredash/redash",
+          "desc": "Connect to any data source, easily visualize and share your data.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "SaturnSQL",
+          "url": "https://saturnsql.com",
+          "desc": "Browser-based collaborative SQL editor for teams, with scheduled query delivery to Google Sheets and Slack (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "SQL Tabs",
+          "url": "http://www.sqltabs.com/",
+          "desc": "Cross Platform Desktop Client for PostgreSQL written in JS.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "SQLPro for Postgres",
+          "url": "http://macpostgresclient.com/",
+          "desc": "Simple, powerful PostgreSQL manager for macOS (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Sutido",
+          "url": "https://sutido.com",
+          "desc": "Windows desktop client covering PostgreSQL, MongoDB, SQL Server, Aerospike and ClickHouse in one window, with autocomplete from the live schema, SSH tunneling and server-side query cancellation (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "temBoard",
+          "url": "https://github.com/dalibo/temboard",
+          "desc": "Web-based PostgreSQL GUI and monitoring.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Teable",
+          "url": "https://github.com/teableio/teable",
+          "desc": "A Super fast, Real-time, Professional, Developer friendly, No code database.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "TablePlus",
+          "url": "https://tableplus.com/",
+          "desc": "Native App which let you edit database and structure. High-end security ensured (Commercial Software).",
+          "roles": [
+            "app-dev"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "TablePro",
+          "url": "https://tablepro.app/",
+          "desc": "Native macOS PostgreSQL client with explain visualization, ER diagrams, and AI assistant. Free, open-source.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Valentina Studio",
+          "url": "https://www.valentina-db.com/en/valentina-studio-overview",
+          "desc": "Cross-platform database administration tool (Free/Commercial)",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "DbGate",
+          "url": "https://dbgate.org",
+          "desc": "The Smartest (no)SQL Database Client",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "WebDB",
+          "url": "https://webdb.app",
+          "desc": "Efficient Database IDE.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "distributions",
+      "name": "Distributions",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "Postgres.app",
+          "url": "https://postgresapp.com/",
+          "desc": "The Easiest Way to Get Started with PostgreSQL on macOS.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Pigsty",
+          "url": "https://github.com/Vonng/pigsty",
+          "desc": "Battery-Included Open-Source Distribution for PostgreSQL with ultimate observability & Database-as-Code toolbox for developers.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "cli",
+      "name": "CLI",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "atlas",
+          "url": "https://github.com/ariga/atlas",
+          "desc": "Atlas is a tool for managing and migrating database schemas using modern DevOps principles.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgcli",
+          "url": "https://github.com/dbcli/pgcli",
+          "desc": "Postgres CLI with autocompletion and syntax highlighting",
+          "roles": [
+            "dba",
+            "app-dev"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgfence",
+          "url": "https://pgfence.com",
+          "desc": "Lints Postgres SQL migrations for lock modes and risky DDL, with safe expand/contract rewrites. CLI plus LSP. Extractors for Prisma, TypeORM, and Knex.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgxcli",
+          "url": "https://github.com/Balaji01-4D/pgxcli",
+          "desc": "Postgres CLI with autocompletion and syntax highlighting written in Go.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgplan",
+          "url": "https://github.com/JacobArthurs/pgplan",
+          "desc": "compare and analyze PostgreSQL EXPLAIN plans from the CLI",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgschema",
+          "url": "https://www.pgschema.com",
+          "desc": "Terraform-style declarative schema migration for Postgres",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg-schema-diff",
+          "url": "https://github.com/stripe/pg-schema-diff",
+          "desc": "CLI (and Golang library) for diffing Postgres schemas and generating SQL migrations with minimal locking.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "MigrationPilot",
+          "url": "https://github.com/mickelsamuel/migrationpilot",
+          "desc": "PostgreSQL migration safety: 112 rules, real-parser lock analysis, auto-fix, GitHub Action, and an MCP server that gates the DDL an AI agent writes. Free, MIT.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgsh",
+          "url": "https://github.com/sastraxi/pgsh",
+          "desc": "Branch your PostgreSQL Database like Git",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "psql",
+          "url": "https://www.postgresql.org/docs/current/static/app-psql.html",
+          "desc": "The built-in PostgreSQL CLI client",
+          "roles": [
+            "dba",
+            "app-dev"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "psql2csv",
+          "url": "https://github.com/fphilipe/psql2csv",
+          "desc": "Run a query in psql and output the result as CSV",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "sabiql",
+          "url": "https://github.com/riii111/sabiql",
+          "desc": "A fast, driver-less TUI to browse, query, and edit PostgreSQL databases.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "schemaspy",
+          "url": "https://github.com/schemaspy/schemaspy",
+          "desc": "SchemaSpy is a JAVA JDBC-compliant tool for generating your database to HTML documentation, including Entity Relationship diagrams",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pdot",
+          "url": "https://gitlab.com/dmfay/pdot",
+          "desc": "Visualize and explore database structures in your shell, from high-context views of the foreign key graph to trigger cascades, role inheritance and permissions, and many more",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "squix",
+          "url": "https://github.com/eduardofuncao/squix",
+          "desc": "SQL command-line client with query management and interactive results.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "server",
+      "name": "Server",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "AgensGraph",
+          "url": "https://bitnine.net/",
+          "desc": "Powerful graph database based on the PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Apache Cloudberry",
+          "url": "https://github.com/apache/cloudberry",
+          "desc": "And MPP PostgreSQL fork. Open source alternative to Greenplum Database.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "FerretDB",
+          "url": "https://www.ferretdb.io",
+          "desc": "A truly Open Source MongoDB alternative on top of PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Postgres-XL",
+          "url": "https://www.postgres-xl.org/",
+          "desc": "Scalable Open Source PostgreSQL-based Database Cluster.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "YugabyteDB",
+          "url": "https://yugabyte.com/",
+          "desc": "Open Source Distributed SQL using  a fork of PostgreSQL on top of distributed storage and transaction",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "Acra",
+          "url": "https://github.com/cossacklabs/acra",
+          "desc": "SQL database security suite: proxy for data protection with transparent \"on the fly\" data encryption, SQL firewall (SQL injections prevention), intrusion detection system.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgrls",
+          "url": "https://github.com/pgrls/pgrls",
+          "desc": "static analyzer for row-level security policies; 36 rules across security, performance, and hygiene with 10 mechanically auto-fixable; includes a semantic policy-diff command for CI gating.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "monitoring",
+      "name": "Monitoring",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "check_pgactivity",
+          "url": "https://github.com/OPMDG/check_pgactivity",
+          "desc": "check\\_pgactivity is designed to monitor PostgreSQL clusters from Nagios. It offers many options to measure and monitor useful performance metrics.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Check_postgres",
+          "url": "https://github.com/bucardo/check_postgres",
+          "desc": "Nagios check\\_postgres plugin for checking status of PostgreSQL databases.",
+          "roles": [
+            "dba",
+            "sre"
+          ],
+          "status": "legacy",
+          "subcat": null
+        },
+        {
+          "name": "coroot",
+          "url": "https://github.com/coroot/coroot",
+          "desc": "Coroot is an open-source APM & Observability tool, a DataDog and NewRelic alternative. Powered by eBPF for rapid insights into system performance.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Datadog",
+          "url": "https://www.datadoghq.com/product/database-monitoring/",
+          "desc": "SaaS monitoring that collects and visualizes metrics, queries, and explain plans, and sends alerts when problems are encountered (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Instrumental",
+          "url": "https://github.com/Instrumental/instrumentald",
+          "desc": "Real-time performance monitoring, including [pre-made graphs](https://instrumentalapp.com/docs/instrumentald/postgresql#suggested-graphs) for ease of setup (Commercial Software)",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "libzbxpgsql",
+          "url": "https://github.com/cavaliercoder/libzbxpgsql",
+          "desc": "Comprehensive PostgreSQL monitoring module for Zabbix.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "myDBA",
+          "url": "https://mydba.dev",
+          "desc": "PostgreSQL performance monitoring with 75+ automated health checks, cluster-aware index advisor, query analysis, and extension monitoring for TimescaleDB, pgvector, and PostGIS (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PMM",
+          "url": "https://github.com/percona/pmm",
+          "desc": "Percona Monitoring and Management (PMM) is a Free and Open Source platform for monitoring and managing PostgreSQL, MySQL, and MongoDB.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Pome",
+          "url": "https://github.com/rach/pome",
+          "desc": "Pome stands for PostgreSQL Metrics. Pome is a PostgreSQL Metrics Dashboard to keep track of the health of your database.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgmetrics",
+          "url": "https://pgmetrics.io/",
+          "desc": "pgmetrics is an open-source, zero-dependency, single-binary tool that can collect a lot of information and statistics from a running PostgreSQL server and display it in easy-to-read text format or export it as JSON and CSV for scripting.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_view",
+          "url": "https://github.com/zalando/pg_view",
+          "desc": "Open-source command-line tool that shows global system stats, per-partition information, memory stats and other information.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgwatch",
+          "url": "https://github.com/cybertec-postgresql/pgwatch",
+          "desc": "PostgreSQL metrics monitoring and dashboards.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgwd",
+          "url": "https://github.com/hrodrig/pgwd",
+          "desc": "monitors PostgreSQL connection usage and stale sessions, with threshold alerts, Prometheus metrics, and multiple notification backends.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgbench",
+          "url": "https://www.postgresql.org/docs/devel/static/pgbench.html",
+          "desc": "Run a benchmark test on PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "opm.io",
+          "url": "http://opm.io",
+          "desc": "Open PostgreSQL Monitoring is a free software suite designed to help you manage your PostgreSQL servers. It can gather stats, display dashboards and send warnings when something goes wrong.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "okmeter.io",
+          "url": "https://okmeter.io/pg",
+          "desc": "Commercial SaaS agent-based monitoring with a very detailed PostgreSQL plugin. It automatically gathers 100s of stats, displays dashboards on every aspect and sends alerts when something goes wrong (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "dexter",
+          "url": "https://github.com/ankane/dexter",
+          "desc": "The automatic indexer for Postgres. Detects slow queries and creates indexes if configured to do so.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_ash",
+          "url": "https://github.com/NikolayS/pg_ash",
+          "desc": "Active Session History for PostgreSQL. Samples pg_stat_activity once per second via pg_cron, stores encoded snapshots, and provides 32 SQL functions for wait event analysis. Pure SQL, no extensions, works on managed providers (RDS, Cloud SQL, Supabase, etc.).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_exporter",
+          "url": "https://github.com/Vonng/pg_exporter",
+          "desc": "Fully customizable Prometheus exporter for PostgreSQL & Pgbouncer with fine-grained execution control.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "postgres_exporter",
+          "url": "https://github.com/wrouesnel/postgres_exporter",
+          "desc": "Prometheus exporter for PostgreSQL server metrics.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "StatsMgr",
+          "url": "https://codeberg.org/data-bene/statsmgr",
+          "desc": "An open-source PostgreSQL extension designed for efficient and organized advanced statistics management.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgvitals",
+          "url": "https://github.com/pgvitals/pgvitals",
+          "desc": "collection of 40 read-only diagnostic queries for spotting common performance problems (slow queries, bloat, vacuum lag, lock contention, replication lag, wraparound risk) using only the standard system catalog with no extensions required, plus an optional CLI that aggregates them into a 0-100 health score.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "extensions",
+      "name": "Extensions",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "pgxn",
+          "url": "https://pgxn.org/",
+          "desc": "PostgreSQL Extension Network - central distribution point for many open-source PostgreSQL extensions.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Extensions listing by joelonsql",
+          "url": "https://gist.github.com/joelonsql/e5aa27f8cc9bd22b8999b7de8aee9d47",
+          "desc": "1000+ PostgreSQL extensions.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Pigsty extensions catalogue",
+          "url": "https://ext.pigsty.io/list/",
+          "desc": "400+ PostgreSQL extensions.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "AGE",
+          "url": "https://github.com/apache/age",
+          "desc": "Adds fully-functional graph database support including Cypher queries.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "OrioleDB",
+          "url": "https://www.orioledb.com/",
+          "desc": "The cloud-native storage engine for PostgreSQL. OrioleDB is a PostgreSQL extension that combines the advantages of both on-disk and in-memory engines.",
+          "roles": [
+            "data-eng"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "Citus",
+          "url": "https://github.com/citusdata/citus",
+          "desc": "Scalable PostgreSQL cluster for real-time workloads.",
+          "roles": [
+            "data-eng",
+            "sre"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "cstore_fdw",
+          "url": "https://github.com/citusdata/cstore_fdw",
+          "desc": "Columnar store for analytics with PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "cyanaudit",
+          "url": "https://pgxn.org/dist/cyanaudit/",
+          "desc": "Cyan Audit provides in-database logging of all DML activity on a column-by-column basis.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_search",
+          "url": "https://github.com/paradedb/paradedb",
+          "desc": "pg_search is a PostgreSQL extension that enables full-text search over SQL tables using the BM25 algorithm, the state-of-the-art ranking function for full-text search.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "psql_bm25s",
+          "url": "https://github.com/Intelligent-Internet/psql_bm25s",
+          "desc": "PostgreSQL extension for BM25-family lexical retrieval with a native index access method and SQL top-k query APIs.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_cron",
+          "url": "https://github.com/citusdata/pg_cron",
+          "desc": "Run periodic jobs in PostgreSQL.",
+          "roles": [
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pglogical",
+          "url": "https://github.com/2ndQuadrant/pglogical",
+          "desc": "Extension that provides logical streaming replication.",
+          "roles": [
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgcat",
+          "url": "https://github.com/kingluo/pgcat",
+          "desc": "Enhanced PostgreSQL logical replication",
+          "roles": [
+            "sre"
+          ],
+          "status": "check",
+          "subcat": null
+        },
+        {
+          "name": "pgmnemo",
+          "url": "https://github.com/pgmnemo/pgmnemo",
+          "desc": "Memory for AI coding agents as an extension: hybrid HNSW+BM25 recall, write-time provenance gates, and an outcome loop measured against a no-memory control (dataset published in-repo).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_barcode",
+          "url": "https://github.com/btouchard/pg_barcode/",
+          "desc": "PostgreSQL SVG QRcode & Datamatrix generator.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_partman",
+          "url": "https://github.com/pgpartman/pg_partman",
+          "desc": "Partition management extension for PostgreSQL.",
+          "roles": [
+            "dba",
+            "data-eng"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pg_paxos",
+          "url": "https://github.com/citusdata/pg_paxos/",
+          "desc": "Basic implementation of Paxos and Paxos-based table replication for a cluster of PostgreSQL nodes.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_shard",
+          "url": "https://github.com/citusdata/pg_shard",
+          "desc": "Extension to scale out real-time reads and writes.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_stat_monitor",
+          "url": "https://github.com/percona/pg_stat_monitor",
+          "desc": "Query Performance Monitoring tool for PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_squeeze",
+          "url": "https://github.com/cybertec-postgresql/pg_squeeze",
+          "desc": "An extension for automatic bloat cleanup with minimal locking.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PGStrom",
+          "url": "https://wiki.postgresql.org/wiki/PGStrom",
+          "desc": "Extension to offload CPU intensive workloads to GPU.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PipelineDB",
+          "url": "https://www.confluent.io/blog/pipelinedb-team-joins-confluent/",
+          "desc": "A PostgreSQL extension that runs SQL queries continuously on streams, incrementally storing results in tables.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "plpgsql_check",
+          "url": "https://github.com/okbob/plpgsql_check",
+          "desc": "Extension that allows to check plpgsql source code.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PostGIS",
+          "url": "http://postgis.net/",
+          "desc": "Spatial and Geographic objects for PostgreSQL.",
+          "roles": [
+            "data-eng",
+            "app-dev"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "PG_Themis",
+          "url": "https://github.com/cossacklabs/pg_themis",
+          "desc": "Postgres binding as extension for crypto library Themis, providing various security services on PgSQL's side.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "zomboDB",
+          "url": "https://github.com/zombodb/zombodb",
+          "desc": "Extension that enables efficient full-text searching via the use of indexes backed by Elasticsearch.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgMemento",
+          "url": "https://github.com/pgMemento/pgMemento",
+          "desc": "Provides an audit trail for your data inside a PostgreSQL database using triggers and server-side functions written in PL/pgSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "TimescaleDB",
+          "url": "https://www.timescale.com/",
+          "desc": "Open-source time-series database fully compatible with Postgres, distributed as extension",
+          "roles": [
+            "data-eng"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgTAP",
+          "url": "https://pgtap.org/",
+          "desc": "Database testing framework for Postgres",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "HypoPG",
+          "url": "https://github.com/HypoPG/hypopg",
+          "desc": "HypoPG provides hypothetical/virtual indexes feature.",
+          "roles": [
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgRouting",
+          "url": "https://github.com/pgRouting/pgrouting",
+          "desc": "pgRouting extends the PostGIS/PostgreSQL geospatial database to provide geospatial routing and other network analysis functionality.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PGroonga",
+          "url": "https://pgroonga.github.io/",
+          "desc": "PGroonga provides a new index access method that uses Groonga allowing super fast full text search feature against all languages.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PGAudit",
+          "url": "https://www.pgaudit.org/",
+          "desc": "The PostgreSQL Audit Extension (or pgaudit) provides detailed session and/or object audit logging via the standard logging facility provided by PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PostgresML",
+          "url": "https://postgresml.org/",
+          "desc": "Machine learning and AI inside your database, including vectors, LLMs, and classic ML. Train, predict and manage the entire lifecycle of machine learning models using only SQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "ParadeDB",
+          "url": "https://github.com/paradedb/paradedb",
+          "desc": "Postgres for Search and Analytics",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PostgreSQL Anonymizer",
+          "url": "https://postgresql-anonymizer.readthedocs.io/en/stable/",
+          "desc": "An extension to mask or replace personally identifiable information (PII) or commercially sensitive data from a Postgres database, through PG Security Labels.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "platforms",
+      "name": "Platforms",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "Atlas4D",
+          "url": "https://github.com/crisbez/atlas4d-base",
+          "desc": "Open-source 4D spatiotemporal platform combining PostGIS, TimescaleDB, pgvector, and H3 for unified geospatial and time-series intelligence.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "neond",
+          "url": "https://github.com/matisiekpl/neond",
+          "desc": "DX-focused control plane for Postgres with branching, PITR, and S3 durability. Ships as a single Docker container with a web dashboard; positions itself as a `postgres:latest` replacement for non-critical workloads.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "work-queues",
+      "name": "Work Queues",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "BeanQueue",
+          "url": "https://github.com/LaunchPlatform/bq",
+          "desc": "A Python work queue framework based on SKIP LOCKED, LISTEN and NOTIFY",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgmq",
+          "url": "https://github.com/pgmq/pgmq",
+          "desc": "A lightweight message queue. Like AWS SQS and RSMQ but on Postgres.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "river",
+          "url": "https://github.com/riverqueue/river",
+          "desc": "A high-performance job processing system for Go and Postgres.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgBoss",
+          "url": "https://github.com/timgit/pg-boss",
+          "desc": "Queueing jobs in Postgres from Node.js like a boss.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "dbos",
+          "url": "https://www.dbos.dev/",
+          "desc": "Durable workflows in Typescript and Python",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Graphile Worker",
+          "url": "https://worker.graphile.org",
+          "desc": "A high performance job queue for PostgreSQL, written in Node.js",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "@andyrmitchell/pg-queue",
+          "url": "https://www.npmjs.com/package/@andyrmitchell/pg-queue",
+          "desc": "The 'No Maintenance' Postgres Queue for Node.js",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "optimization",
+      "name": "Optimization",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "EverSQL",
+          "url": "https://www.eversql.com/",
+          "desc": "Automated query optimization tool, monitoring and analysis tool, indexing recommendation tool. (Commercial Software)",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PEV2",
+          "url": "https://github.com/dalibo/pev2",
+          "desc": "Online Postgres Explain Visualizer.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_flame",
+          "url": "https://github.com/mgartner/pg_flame",
+          "desc": "A flamegraph generator for query plans.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PgHero",
+          "url": "https://github.com/ankane/pghero",
+          "desc": "PostgreSQL insights made easy.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgMustard",
+          "url": "https://www.pgmustard.com/",
+          "desc": "A modern user interface",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgtune",
+          "url": "https://github.com/gregs1104/pgtune/",
+          "desc": "PostgreSQL configuration wizard.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgtune",
+          "url": "https://github.com/le0pard/pgtune",
+          "desc": "Online version of PostgreSQL configuration wizard.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgconfig.org",
+          "url": "https://github.com/sebastianwebber/pgconfig",
+          "desc": "PostgreSQL Online Configuration Tool (also based on pgtune).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PoWA",
+          "url": "https://powa.readthedocs.io/en/latest/",
+          "desc": "PostgreSQL Workload Analyzer gathers performance stats and provides real-time charts and graphs to help monitor and tune your PostgreSQL servers.",
+          "roles": [
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pg_web_stats",
+          "url": "https://github.com/kirs/pg_web_stats",
+          "desc": "Web UI to view pg_stat_statements.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "TimescaleDB Tune",
+          "url": "https://github.com/timescale/timescaledb-tune",
+          "desc": "a program for tuning a TimescaleDB database to perform its best based on the host's resources such as memory and number of CPUs.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Metis",
+          "url": "https://www.metisdata.io/product/troubleshooting",
+          "desc": "Metis provides observability and performance tuning for SQL databases including PostgreSQL. (Commercial Software)",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "aqo",
+          "url": "https://github.com/postgrespro/aqo",
+          "desc": "Adaptive query optimization for PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgassistant",
+          "url": "https://github.com/beh74/pgassistant-community",
+          "desc": "A PostgreSQL tool for developers to help understand, optimize database with LLM and pgTune integration.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "utilities",
+      "name": "Utilities",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "apgdiff",
+          "url": "https://www.apgdiff.com/",
+          "desc": "Compares two database dump files and creates output with DDL statements that can be used to update old database schema to new one.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "bemi",
+          "url": "https://github.com/BemiHQ/bemi",
+          "desc": "Automatic data change tracking for PostgreSQL",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "ERAlchemy",
+          "url": "https://github.com/Alexis-benoist/eralchemy",
+          "desc": "ERAlchemy generates Entity Relation (ER) diagram from databases.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "flyway",
+          "url": "https://flywaydb.org/",
+          "desc": "Schema migration tool for Postgres and others.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "GatewayD",
+          "url": "https://github.com/gatewayd-io/gatewayd",
+          "desc": "Cloud-native database gateway and framework for building data-driven applications. Like API gateways, for databases.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Greenmask",
+          "url": "https://github.com/GreenmaskIO/greenmask",
+          "desc": "Database anonymization and synthetic data generation tool for MySQL and PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Hasura GraphQL Engine",
+          "url": "https://github.com/hasura/graphql-engine",
+          "desc": "Blazing fast, instant realtime GraphQL APIs on Postgres with fine grained access control, also trigger webhooks on database events.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "ldap2pg",
+          "url": "https://github.com/dalibo/ldap2pg",
+          "desc": "Synchronize roles and privileges from YML and LDAP.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "migra",
+          "url": "https://github.com/djrobstep/migra",
+          "desc": "Like diff but for Postgres schemas.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "mysql-postgresql-converter",
+          "url": "https://github.com/lanyrd/mysql-postgresql-converter",
+          "desc": "Lanyrd's MySQL to PostgreSQL conversion script.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "NServiceBus.Transport.PostgreSql",
+          "url": "https://github.com/Particular/NServiceBus.SqlServer",
+          "desc": "The NServiceBus.Transport.PostgreSql library allows .NET developers to [use a PostgreSQL database as a message broker](https://docs.particular.net/transports/postgresql). (Commerical Software)",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "ora2pg",
+          "url": "http://ora2pg.darold.net",
+          "desc": "Perl module to export an Oracle database schema to a PostgreSQL compatible schema.",
+          "roles": [
+            "dba",
+            "data-eng"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pg_activity",
+          "url": "https://github.com/dalibo/pg_activity",
+          "desc": "top like application for PostgreSQL server activity monitoring.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg-formatter",
+          "url": "https://github.com/gajus/pg-formatter",
+          "desc": "A PostgreSQL SQL syntax beautifier (Node.js).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg-safe-migrate",
+          "url": "https://github.com/defnotwig/pg-safe-migrate",
+          "desc": "Safety-first Node.js migration engine with advisory locks, SHA-256 drift detection, and 10 built-in lint rules for PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pganalyze",
+          "url": "https://pganalyze.com",
+          "desc": "PostgreSQL Performance Monitoring (Commercial Software).",
+          "roles": [
+            "dba",
+            "sre"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgbadger",
+          "url": "https://github.com/darold/pgbadger",
+          "desc": "Fast PostgreSQL Log Analyzer.",
+          "roles": [
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "PgBouncer",
+          "url": "http://www.pgbouncer.org/",
+          "desc": "Lightweight connection pooler for PostgreSQL.",
+          "roles": [
+            "dba",
+            "sre"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgCenter",
+          "url": "https://github.com/lesovsky/pgcenter",
+          "desc": "Provides convenient interface to various statistics, management task, reloading services, viewing log files and canceling or terminating database backends.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_chameleon",
+          "url": "https://github.com/the4thdoctor/pg_chameleon",
+          "desc": "Real time replica from MySQL to PostgreSQL with optional type override migration and migration capabilities.",
+          "roles": [
+            "data-eng"
+          ],
+          "status": "check",
+          "subcat": null
+        },
+        {
+          "name": "pgclimb",
+          "url": "https://github.com/lukasmartinelli/pgclimb",
+          "desc": "Export data from PostgreSQL into different data formats.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_docs_bot",
+          "url": "https://github.com/mchristofides/pg_docs_bot/",
+          "desc": "Browser extension to redirect PostgreSQL docs links to the current version.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgfutter",
+          "url": "https://github.com/lukasmartinelli/pgfutter",
+          "desc": "Import CSV and JSON into PostgreSQL the easy way.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgFirstAid",
+          "url": "https://github.com/randoneering/pgFirstAid",
+          "desc": "Easy-to-deploy, open source PostgreSQL function that provides a prioritized list of actions to improve database stability and performance. Directly inspired by Brent Ozar's FirstResponderKit for SQL Server.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PGInsight",
+          "url": "http://pginsight.io/",
+          "desc": "CLI tool to easily dig deep inside your PostgreSQL database.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_insights",
+          "url": "https://github.com/lob/pg_insights",
+          "desc": "Convenient SQL for monitoring Postgres database health.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgloader",
+          "url": "https://github.com/dimitri/pgloader",
+          "desc": "Loads data into PostgreSQL using the COPY streaming protocol, and does so with separate threads for reading and writing data.",
+          "roles": [
+            "data-eng",
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgMonitor",
+          "url": "https://github.com/CrunchyData/pgmonitor",
+          "desc": "Postgres metrics collection and visualization that can be deployed to bare metal, virtual machines, or Kubernetes.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgpool-II",
+          "url": "https://www.pgpool.net/mediawiki/index.php/Main_Page",
+          "desc": "Middleware that provides connection pooling, replication, load balancing and limiting exceeding connections.",
+          "roles": [
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "pgrecon",
+          "url": "https://github.com/Muzzammil242/pgrecon",
+          "desc": "Offline Oracle-to-PostgreSQL migration assessment and schema conversion; parses PL/SQL with a real grammar, reports incompatibilities, estimates effort.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgspot",
+          "url": "https://github.com/timescale/pgspot",
+          "desc": "Spot vulnerabilities in PostgreSQL extension scripts.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg-spot-operator",
+          "url": "https://github.com/pg-spot-ops/pg-spot-operator",
+          "desc": "A daemon to run stateful Postgres on cheap AWS Spot VMs",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgsync",
+          "url": "https://github.com/ankane/pgsync",
+          "desc": "Tool to sync PostgreSQL data to your local machine.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PGXN client",
+          "url": "https://github.com/pgxn/pgxnclient",
+          "desc": "Command line tool to interact with the PostgreSQL Extension Network",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "postgresql-metrics",
+          "url": "https://github.com/spotify/postgresql-metrics",
+          "desc": "Tool that extracts and provides metrics for your PostgreSQL database.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PostgREST",
+          "url": "https://github.com/PostgREST/postgrest",
+          "desc": "Serves a fully RESTful API from any existing PostgreSQL database.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pREST",
+          "url": "https://github.com/prest/prest",
+          "desc": "Serve a RESTful API from any PostgreSQL database (Golang)",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PostGraphile",
+          "url": "https://github.com/graphile/postgraphile",
+          "desc": "Instant GraphQL API or GraphQL schema for your PostgreSQL database",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "yoke",
+          "url": "https://github.com/nanopack/yoke",
+          "desc": "PostgreSQL high-availability cluster with auto-failover and automated cluster recovery.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pglistend",
+          "url": "https://github.com/kabirbaidhya/pglistend",
+          "desc": "A lightweight PostgresSQL `LISTEN`/`NOTIFY` daemon built on top of `node-postgres`.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "ZSON",
+          "url": "https://github.com/postgrespro/zson",
+          "desc": "PostgreSQL extension for transparent JSONB compression",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_bulkload",
+          "url": "http://ossc-db.github.io/pg_bulkload/index.html",
+          "desc": "It's a high speed data loading utility for PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_migrate",
+          "url": "https://github.com/jwdeitch/pg_migrate",
+          "desc": "Manage PostgreSQL codebases and make VCS simple.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg_timetable",
+          "url": "https://github.com/cybertec-postgresql/pg_timetable",
+          "desc": "Advanced job scheduler for PostgreSQL.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "sqitch",
+          "url": "https://github.com/sqitchers/sqitch",
+          "desc": "Tool for managing versioned schema deployment",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgmigrate",
+          "url": "https://github.com/yandex/pgmigrate",
+          "desc": "CLI tool to evolve schema migrations, developed by Yandex.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgcmp",
+          "url": "https://github.com/cbbrowne/pgcmp",
+          "desc": "Tool to compare database schemas, with capability to accept some persistent differences",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pg-differ",
+          "url": "https://github.com/multum/pg-differ",
+          "desc": "Tool for easy initialization / updating of the structure of PostgreSQL tables, migration alternative (Node.js).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Qail",
+          "url": "https://github.com/qail-io/qail",
+          "desc": "rust-first typed AST pipeline for PostgreSQL with compile-time query checks and built-in tenant scoping.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "sqlcheck",
+          "url": "https://github.com/jarulraj/sqlcheck",
+          "desc": "Automatically detects common SQL anti-patterns. Such anti-patterns often slow down queries. Addressing them will, therefore, help accelerate queries.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "postgres-checkup",
+          "url": "https://gitlab.com/postgres-ai/postgres-checkup",
+          "desc": "a new-generation diagnostics tool that allows users to collect deep analysis of the health of a Postgres database.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Pyrseas",
+          "url": "https://github.com/perseas/Pyrseas",
+          "desc": "Postgres database schema versioning.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "ScaffoldHub.io",
+          "url": "https://scaffoldhub.io",
+          "desc": "Generate fullstack PostgreSQL apps with Angular, Vue or React (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "planter",
+          "url": "https://github.com/achiku/planter",
+          "desc": "Generate PlantUML ER diagram textual description from PostgreSQL tables",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pgroll",
+          "url": "https://github.com/xataio/pgroll",
+          "desc": "Zero-downtime, reversible, schema migrations for Postgres",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "RegreSQL",
+          "url": "https://github.com/dimitri/regresql",
+          "desc": "Tool to build, maintain and execute a regression testing suite for SQL queries.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "diesel-guard",
+          "url": "https://github.com/ayarotsky/diesel-guard",
+          "desc": "Linter for dangerous Postgres migration patterns in Diesel and SQLx.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Syncle",
+          "url": "https://syncle.dev",
+          "desc": "Web interface for syncing rows between Postgres and MySQL, SQLite, MongoDB or Redis, by backfill, polling, or logical replication.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "language-bindings",
+      "name": "Language bindings",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "Postmodern",
+          "url": "https://github.com/marijnh/Postmodern",
+          "desc": "Common Lisp binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Common Lisp"
+        },
+        {
+          "name": "clj-postgresql",
+          "url": "https://github.com/remodoy/clj-postgresql",
+          "desc": "Clojure binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Clojure"
+        },
+        {
+          "name": "postgrex",
+          "url": "https://github.com/elixir-ecto/postgrex",
+          "desc": "Elixir binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Elixir"
+        },
+        {
+          "name": "pq",
+          "url": "https://github.com/lib/pq",
+          "desc": "Go binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Go"
+        },
+        {
+          "name": "pgx",
+          "url": "https://github.com/jackc/pgx",
+          "desc": "Go binding",
+          "roles": [
+            "app-dev"
+          ],
+          "status": "active",
+          "subcat": "Go"
+        },
+        {
+          "name": "go-pg",
+          "url": "https://github.com/go-pg/pg",
+          "desc": "Go binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Go"
+        },
+        {
+          "name": "postgresql-simple",
+          "url": "http://hackage.haskell.org/package/postgresql-simple",
+          "desc": "Haskell binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Haskell"
+        },
+        {
+          "name": "PostgreSQL JDBC Driver",
+          "url": "https://jdbc.postgresql.org/",
+          "desc": "Java binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Java"
+        },
+        {
+          "name": "Vert.x PostgreSQL Client",
+          "url": "https://vertx.io/docs/vertx-pg-client/java/",
+          "desc": "Java binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Java"
+        },
+        {
+          "name": "luapgsql",
+          "url": "https://github.com/arcapos/luapgsql",
+          "desc": "Lua binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Lua"
+        },
+        {
+          "name": "Npgsql",
+          "url": "https://github.com/npgsql/npgsql",
+          "desc": ".Net/.Net Core binding",
+          "roles": [
+            "app-dev"
+          ],
+          "status": "active",
+          "subcat": ".Net/.Net Core"
+        },
+        {
+          "name": "node-postgres",
+          "url": "https://github.com/brianc/node-postgres",
+          "desc": "Node binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Node"
+        },
+        {
+          "name": "pg-promise",
+          "url": "https://github.com/vitaly-t/pg-promise",
+          "desc": "Node binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Node"
+        },
+        {
+          "name": "pogi",
+          "url": "https://github.com/holdfenytolvaj/pogi",
+          "desc": "Node binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Node"
+        },
+        {
+          "name": "slonik",
+          "url": "https://github.com/gajus/slonik",
+          "desc": "Node binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Node"
+        },
+        {
+          "name": "postgres",
+          "url": "https://github.com/porsager/postgres",
+          "desc": "Node binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Node"
+        },
+        {
+          "name": "DBD-Pg",
+          "url": "https://metacpan.org/pod/distribution/DBD-Pg/Pg.pm",
+          "desc": "Perl binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Perl"
+        },
+        {
+          "name": "Pomm",
+          "url": "http://www.pomm-project.org",
+          "desc": "PHP binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "PHP"
+        },
+        {
+          "name": "pecl/pq",
+          "url": "https://github.com/m6w6/ext-pq",
+          "desc": "PHP binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "PHP"
+        },
+        {
+          "name": "psycopg2",
+          "url": "https://pypi.org/project/psycopg2/",
+          "desc": "Python binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Python"
+        },
+        {
+          "name": "asyncpg",
+          "url": "https://pypi.org/project/asyncpg/",
+          "desc": "Python binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Python"
+        },
+        {
+          "name": "pg8000",
+          "url": "https://pypi.org/project/pg8000/",
+          "desc": "Python binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Python"
+        },
+        {
+          "name": "RPostgres",
+          "url": "https://github.com/r-dbi/RPostgres",
+          "desc": "R binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "R"
+        },
+        {
+          "name": "RPostgreSQL",
+          "url": "https://github.com/tomoakin/RPostgreSQL",
+          "desc": "R binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "R"
+        },
+        {
+          "name": "pg",
+          "url": "https://github.com/ged/ruby-pg",
+          "desc": "Ruby binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Ruby"
+        },
+        {
+          "name": "rust-postgresql",
+          "url": "https://github.com/sfackler/rust-postgres",
+          "desc": "Rust binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Rust"
+        },
+        {
+          "name": "pgx",
+          "url": "https://github.com/tcdi/pgx",
+          "desc": "Rust binding",
+          "roles": [
+            "app-dev"
+          ],
+          "status": "active",
+          "subcat": "Rust"
+        },
+        {
+          "name": "wtx",
+          "url": "https://github.com/c410-f3r/wtx",
+          "desc": "Rust binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Rust"
+        },
+        {
+          "name": "zapatos",
+          "url": "https://github.com/jawj/zapatos",
+          "desc": "TypeScript binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "TypeScript"
+        },
+        {
+          "name": "pg.zig",
+          "url": "https://github.com/karlseguin/pg.zig",
+          "desc": "Zig binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Zig"
+        },
+        {
+          "name": "qail-zig",
+          "url": "https://github.com/qail-io/qail-zig",
+          "desc": "Zig binding",
+          "roles": [],
+          "status": "unverified",
+          "subcat": "Zig"
+        }
+      ]
+    },
+    {
+      "id": "paas",
+      "name": "PaaS",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "Aiven PostgreSQL",
+          "url": "https://aiven.io/postgresql",
+          "desc": "PostgreSQL as a service in AWS, Azure, DigitalOcean, Google Cloud and UpCloud; plans range from $19/month single node instances to large highly-available setups, free trial for two weeks.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Amazon RDS for PostgreSQL",
+          "url": "https://aws.amazon.com/rds/postgresql/",
+          "desc": "Amazon Relational Database Service (RDS) for PostgreSQL",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Azure Database for PostgreSQL",
+          "url": "https://azure.microsoft.com/en-us/services/postgresql/",
+          "desc": "Azure Database for PostgreSQL provides fully managed, enterprise-ready community PostgreSQL database as a service. It provides builtin HA, elastic scaling and native integration with Azure ecosystem.",
+          "roles": [
+            "sre",
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "Crunchy Bridge",
+          "url": "https://www.crunchydata.com/products/crunchy-bridge/",
+          "desc": "Fully managed Postgres from the Postgres experts. Available across all major cloud providers: Amazon AWS, Google GCP, Microsoft Azure. No lock-in with full super-user support.",
+          "roles": [
+            "sre",
+            "dba"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "Database Labs",
+          "url": "https://www.databaselabs.io",
+          "desc": "Get a production-ready cloud PostgreSQL server in minutes, from $20 a month Backups, monitoring, patches, and 24/7 tech support all included.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "DigitalOcean Managed Databases",
+          "url": "https://www.digitalocean.com/products/managed-databases/",
+          "desc": "Fully managed PostgreSQL databases. No free plan. Starting at $15/mo. Daily backups with point-in-time recovery. Standby nodes with auto-failover.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Google Cloud SQL for PostgreSQL",
+          "url": "https://cloud.google.com/sql/docs/postgres/",
+          "desc": "Fully-managed database service that makes it easy to set up, maintain, manage, and administer your PostgreSQL relational databases on Google Cloud Platform.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Heroku Postgres",
+          "url": "https://elements.heroku.com/addons/heroku-postgresql",
+          "desc": "Plans from free to huge, operated by PostgreSQL experts. Does not require running your app on Heroku. Free plan includes 10,000 rows, 20 connections, up to two backups, and has PostGIS support.",
+          "roles": [
+            "app-dev"
+          ],
+          "status": "check",
+          "subcat": null
+        },
+        {
+          "name": "OVHcloud Cloud Databases",
+          "url": "https://www.ovhcloud.com/en/public-cloud/databases/",
+          "desc": "Highly available, scalable, and secured PostgreSQL. Daily backups with point-in-time recovery, no lock-in, free incoming and outgoing traffic.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Render Managed PostgreSQL",
+          "url": "https://render.com/docs/databases",
+          "desc": "Secure, reliable, and completely hands-off managed PostgreSQL. Encryption at rest, automated backups, and expandable SSD storage included in all plans. Plans start at $7 per month for 256MB RAM and 1GB storage (free for first 90 days).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Rivestack",
+          "url": "https://rivestack.io",
+          "desc": "Managed PostgreSQL with pgvector pre-installed and HNSW-tuned for vector search. Free tier (2 GB, no credit card), flat-priced dedicated instances from $15/month, EU and US regions.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "ScaleGrid PostgreSQL DBaaS",
+          "url": "https://scalegrid.io/postgresql.html",
+          "desc": "Fully managed PostgreSQL hosting with high availability, dedicated servers, and superuser control on the #1 multi-cloud Amazon RDS alternative.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Scaleway Managed Database",
+          "url": "https://www.scaleway.com/en/database/",
+          "desc": "Fully managed PostgreSQL databases with HA, scaling, and automated backups, hosted in the EU. Starting at \u20ac10 per month.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Supabase",
+          "url": "https://www.supabase.com",
+          "desc": "Fully managed Postgres with read replicas, point-in-time-recovery, support packages, browser based GUI, and a generous free tier.",
+          "roles": [
+            "app-dev"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "Neon",
+          "url": "https://neon.com",
+          "desc": "Serverless Postgres that separates storage and compute. Branching, scale-to-zero, read replicas with no extra storage, instant restore (PITR), managed authentication, and a PostgREST-compatible Data API.",
+          "roles": [
+            "app-dev",
+            "sre"
+          ],
+          "status": "active",
+          "subcat": null
+        },
+        {
+          "name": "Nile",
+          "url": "https://www.thenile.dev/",
+          "desc": "Fully managed PostgreSQL . Nile decouples storage from compute and virtualizes tenants to ship multi-tenant AI applications fast, safe, and with limitless scale. Free tier provides unlimited databases.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "PlanetScale",
+          "url": "https://planetscale.com/postgres",
+          "desc": "PlanetScale for Postgres provides fully-managed, high availability PostgreSQL database clusters built on modern cloud infrastructure.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Vela",
+          "url": "https://vela.run",
+          "desc": "Postgres-based backend-as-a-service built for modern AI apps. Offers instant database branches and clones, production-like test environments, and serverless scaling.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Thalassa Cloud DBaaS",
+          "url": "https://thalassa.cloud/products/databases/postgresql/",
+          "desc": "Fully managed PostgreSQL database, multi-AZ, automated backups, hosted in the Netherlands.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "docker-images",
+      "name": "Docker images",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "citusdata/citus",
+          "url": "https://hub.docker.com/r/citusdata/citus/",
+          "desc": "Citus official images with citus extensions. Based on the official Postgres container.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "mdillon/postgis",
+          "url": "https://hub.docker.com/r/mdillon/postgis/",
+          "desc": "PostGIS 2.3 on Postgres 9. Based on the official Postgres container.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "paradedb/paradedb",
+          "url": "https://hub.docker.com/r/paradedb/paradedb/",
+          "desc": "ParadeDB is Postgres for Search and Analytics. Based on the official Postgres container with pg_search extension.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "pglayers",
+          "url": "https://github.com/pglayers/pglayers",
+          "desc": "Pre-built PostgreSQL extensions as composable Docker layers. 50+ extensions, ready-to-use combined images (full, Azure-compatible).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "postgres",
+          "url": "https://hub.docker.com/_/postgres/",
+          "desc": "Official postgres container (from Docker)",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes",
+      "blurb": "",
+      "source": "awesome-postgres (CC0-1.0)",
+      "tools": [
+        {
+          "name": "Crunchy Operator",
+          "url": "https://github.com/CrunchyData/postgres-operator",
+          "desc": "Production PostgreSQL for Kubernetes, from high availability Postgres clusters to full-scale database-as-a-service.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Fujitsu Enterprise Postgres for Kubernetes",
+          "url": "https://www.postgresql.fastware.com/",
+          "desc": "Enterprise-grade PostgreSQL on OpenShift Container Platform (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Kubegres Operator",
+          "url": "https://github.com/reactive-tech/kubegres",
+          "desc": "Kubegres is a Kubernetes operator allowing to deploy one or many clusters of PostgreSql instances and manage databases replication, failover and backup.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "StackGres Operator",
+          "url": "https://github.com/ongres/stackgres/",
+          "desc": "Full Stack PostgreSQL on Kubernetes.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Zalando Operator",
+          "url": "https://github.com/zalando/postgres-operator",
+          "desc": "Creates and manages PostgreSQL clusters running in Kubernetes.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "CloudNativePG operator",
+          "url": "https://github.com/cloudnative-pg/cloudnative-pg",
+          "desc": "A comprehensive platform designed to seamlessly manage PostgreSQL databases within Kubernetes environments.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "KubeDB operator",
+          "url": "https://kubedb.com/",
+          "desc": "Run Production-Grade Databases on Kubernetes (Commercial Software).",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Percona PostgreSQL Operator",
+          "url": "https://github.com/percona/percona-postgresql-operator",
+          "desc": "Percona Operator for PostgreSQL based on Crunchy Data operator.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        },
+        {
+          "name": "Percona Everest Operator",
+          "url": "https://github.com/percona/everest-operator",
+          "desc": "Everest Operator is a Kubernetes Operator responsible for managing the lifecycle of MySQL, MongoDB, and PostgreSQL databases. It leverages Percona's Kubernetes Operators for MySQL, MongoDB, and PostgreSQL under the hood but provides a unified API and a single pane of glass for managing all three database types.",
+          "roles": [],
+          "status": "unverified",
+          "subcat": null
+        }
+      ]
+    }
+  ],
+  "resources": {
+    "name": "Resources",
+    "id": "resources",
+    "blurb": "Learning material, community and external lists.",
+    "subcats": [
+      {
+        "name": "Tutorials",
+        "tools": [
+          {
+            "name": "Backup and recover a PostgreSQL DB using wal-e",
+            "url": "https://coderwall.com/p/cwe2_a/backup-and-recover-a-postgres-db-using-wal-e",
+            "desc": "Tutorial about setting up continuous archiving in PostgreSQL using wal-e."
+          },
+          {
+            "name": "Operations cheat sheet",
+            "url": "https://wiki.postgresql.org/wiki/Operations_cheat_sheet",
+            "desc": "Operations cheat sheet from PostgreSQL Wiki."
+          },
+          {
+            "name": "PG Casts",
+            "url": "https://www.pgcasts.com",
+            "desc": "Free weekly PostgreSQL screencasts by Hashrocket."
+          },
+          {
+            "name": "Postgres Guide",
+            "url": "http://postgresguide.com/",
+            "desc": "Guide designed as an aid for beginners and experienced users to find specific tips and explore tools available within PostgreSQL."
+          },
+          {
+            "name": "PostgreSQL Access Control",
+            "url": "https://andersnasell.gumroad.com/l/postgresql-access-control",
+            "desc": "The complete mental model: roles, grants, ownership, membership, policies, and default privileges as an integrated system. PDF + video, ~60 min."
+          },
+          {
+            "name": "PostgreSQL Exercises",
+            "url": "https://pgexercises.com/",
+            "desc": "Site  to make it easy to learn PostgreSQL by doing exercises."
+          },
+          {
+            "name": "PostgreSQL Terminal Simulator",
+            "url": "https://devops-daily.com/games/postgres-terminal-simulator",
+            "desc": "Guided psql lessons in a simulated terminal in the browser: meta-commands, EXPLAIN, indexes and transactions. Free, no signup."
+          },
+          {
+            "name": "tutorialspoint PostgreSQL tutorial",
+            "url": "http://www.tutorialspoint.com/postgresql/",
+            "desc": "Very extensive collection of tutorials on PostgreSQL"
+          },
+          {
+            "name": "postgresDBSamples",
+            "url": "https://github.com/morenoh149/postgresDBSamples",
+            "desc": "A collection of sample postgres schemas"
+          },
+          {
+            "name": "PostgreSQL Primer for Busy People",
+            "url": "https://zaiste.net/posts/postgresql-primer-for-busy-people/",
+            "desc": "A collection of the most common commands used in PostgreSQL"
+          },
+          {
+            "name": "pg-utils",
+            "url": "https://github.com/dataegret/pg-utils",
+            "desc": "Useful DBA tools by Data Egret"
+          },
+          {
+            "name": "pagila",
+            "url": "https://github.com/xzilla/pagila",
+            "desc": "Pagila, Postgres Sample Database"
+          },
+          {
+            "name": "SQL Syntax Cheat Sheet",
+            "url": "https://github.com/mergisi/sql-syntax-cheat-sheet",
+            "desc": "Comprehensive SQL syntax reference covering window functions, CTEs, and PostgreSQL-specific syntax (UPSERT, JSON queries, array operations)."
+          }
+        ]
+      },
+      {
+        "name": "Blogs",
+        "tools": [
+          {
+            "name": "Planet PostgreSQL",
+            "url": "https://planet.postgresql.org/",
+            "desc": "Blog aggregation service for PostgreSQL."
+          },
+          {
+            "name": "Andrew Dunstan's PostgreSQL and Technical blog",
+            "url": "http://adpgtech.blogspot.com/search/label/PostgreSQL/",
+            "desc": ""
+          },
+          {
+            "name": "Bruce Momjian's PostgreSQL blog",
+            "url": "https://momjian.us/main/blogs/pgblog.html",
+            "desc": ""
+          },
+          {
+            "name": "Craig Kerstiens PostgreSQL posts",
+            "url": "http://www.craigkerstiens.com/categories/postgres/",
+            "desc": "Set of posts on PostgreSQL cool features, tips and tricks."
+          },
+          {
+            "name": "Database Soup",
+            "url": "http://www.databasesoup.com/search/label/postgresql/",
+            "desc": "Josh Berkus' blog."
+          },
+          {
+            "name": "Michael Paquier's blog",
+            "url": "https://paquier.xyz/",
+            "desc": ""
+          },
+          {
+            "name": "Percona's PostgreSQL blog posts",
+            "url": "https://www.percona.com/blog/category/postgresql/",
+            "desc": ""
+          },
+          {
+            "name": "Robert Haas' blog",
+            "url": "http://rhaas.blogspot.com/search/label/postgresql/",
+            "desc": ""
+          },
+          {
+            "name": "select * from depesz;",
+            "url": "https://www.depesz.com/tag/postgresql/",
+            "desc": "Hubert Lubaczewski's blog."
+          },
+          {
+            "name": "Metis Blog",
+            "url": "https://www.metisdata.io/blog",
+            "desc": "Set of posts on PostgreSQL, SQL databases, performance, and tuning."
+          },
+          {
+            "name": "Digoal's PostgreSQL and Technical blog(Chinese Language)",
+            "url": "https://github.com/digoal/blog/blob/master/README.md",
+            "desc": ""
+          },
+          {
+            "name": "Pigsty blog / PostgreSQL",
+            "url": "https://pigsty.io/blog/pg/",
+            "desc": "Blog by the author of PIGSTY with insightful articles on PostgreSQL (as well as databases and cloud infrastructure)."
+          },
+          {
+            "name": "BigData Boutique Blog / PostgreSQL",
+            "url": "https://bigdataboutique.com/blog/tagged/postgresql",
+            "desc": "Blog by the BigData Boutique team, mostly with analytics focus)."
+          }
+        ]
+      },
+      {
+        "name": "Books",
+        "tools": [
+          {
+            "name": "PostgreSQL Mistakes and How to Avoid Them",
+            "url": "https://www.manning.com/books/postgresql-mistakes-and-how-to-avoid-them",
+            "desc": ""
+          },
+          {
+            "name": "The Internals of PostgreSQL",
+            "url": "https://www.interdb.jp/pg/index.html",
+            "desc": "A free e-book by Hironobu Suzuki"
+          },
+          {
+            "name": "PostgreSQL 14 Internals",
+            "url": "https://postgrespro.com/community/books/internals",
+            "desc": "A free e-book by Egor Rogov"
+          },
+          {
+            "name": "Lift the Elephant",
+            "url": "https://leanpub.com/lift-the-elephant",
+            "desc": "A practical guide to scaling Postgres in production, covering tuning, connection pooling, partitioning, and high availability."
+          }
+        ]
+      },
+      {
+        "name": "Documentation",
+        "tools": [
+          {
+            "name": "Wiki",
+            "url": "https://wiki.postgresql.org/wiki/Main_Page",
+            "desc": "user documentation, how-tos, and tips 'n' tricks"
+          },
+          {
+            "name": "pgPedia",
+            "url": "https://pgpedia.info/",
+            "desc": "An encyclopedia of things related to postgreSQL."
+          },
+          {
+            "name": "create_pg_super_document",
+            "url": "https://ryogrid.github.io/create_pg_super_document/index.html",
+            "desc": "A project that aim to generate documentation for all symbols in the PostgreSQL codebase using AI agents"
+          }
+        ]
+      },
+      {
+        "name": "Newsletters",
+        "tools": [
+          {
+            "name": "Postgres Weekly",
+            "url": "https://postgresweekly.com/",
+            "desc": "Weekly newsletter that contains articles, news, and repos relevant to PostgreSQL."
+          },
+          {
+            "name": "pgMustard newsletter",
+            "url": "https://www.pgmustard.com/newsletter",
+            "desc": "Monthly newsletter that contains Postgres performance articles and videos."
+          },
+          {
+            "name": "pgsql-hackers Weekly Digest",
+            "url": "https://ryogrid.net/pgsql-hackers-digest/",
+            "desc": "Weekly digest of the pgsql-hackers mailing list that provides a list of active threads, thread summaries, and more."
+          }
+        ]
+      },
+      {
+        "name": "Podcasts",
+        "tools": [
+          {
+            "name": "PostgresFM",
+            "url": "https://postgres.fm/",
+            "desc": "Weekly discussions about Postgres topics."
+          },
+          {
+            "name": "Scaling Postgres",
+            "url": "https://www.scalingpostgres.com/",
+            "desc": "Weekly roundups of PostgreSQL related content."
+          },
+          {
+            "name": "Path to Citus Con",
+            "url": "https://www.citusdata.com/podcast/path-to-citus-con/",
+            "desc": "Monthly interviews with people in the Postgres world."
+          }
+        ]
+      },
+      {
+        "name": "Videos",
+        "tools": [
+          {
+            "name": "Citus Data Youtube channel",
+            "url": "https://www.youtube.com/channel/UC8jpoK1BqQhDh6HDGFnM_DA/videos",
+            "desc": "Citus related videos"
+          },
+          {
+            "name": "EnterpriseDB Youtube channel",
+            "url": "https://www.youtube.com/channel/UCkIPoYyNr1OHgTo0KwE9HJw",
+            "desc": "EnterpriseDB related videos"
+          },
+          {
+            "name": "Postgres Conference Youtube channel",
+            "url": "https://www.youtube.com/channel/UCsJkVvxwoM7R9oRbzvUhbPQ/videos",
+            "desc": "Conference videos"
+          },
+          {
+            "name": "Scaling Postgres",
+            "url": "https://www.scalingpostgres.com/",
+            "desc": "Postgres video blog series by Creston Jamison"
+          },
+          {
+            "name": "PostgresTV Youtube channel",
+            "url": "https://www.youtube.com/@PostgresTV",
+            "desc": "Postgres talks, hacking sessions, interviews, and podcast episodes"
+          }
+        ]
+      },
+      {
+        "name": "Community",
+        "tools": [
+          {
+            "name": "Mailing lists",
+            "url": "https://www.postgresql.org/list/",
+            "desc": "Official mailing lists for Postgres for support, outreach, and more. One of the primary channels of communication in the Postgres community."
+          },
+          {
+            "name": "Reddit",
+            "url": "https://www.reddit.com/r/PostgreSQL/",
+            "desc": "A reddit community for PostgreSQL users with over 12000 users"
+          },
+          {
+            "name": "Slack",
+            "url": "https://pgtreats.info/slack-invite",
+            "desc": "Slack workspace for Postgres with over 20k members"
+          },
+          {
+            "name": "Russian",
+            "url": "https://t.me/pgsql",
+            "desc": "* Telegram - Several groups for PostgreSQL in different languages: [Russian](https://t.me/pgsql) >4200 people, [Brazilian Portuguese](https://t.me/postgresqlbr) >2300 people, [Indonesian](https://t.me/postgresql_id) ~1000 people, [English](https://t.me/postgreschat) >750 people"
+          },
+          {
+            "name": "#postgresql on Libera Chat",
+            "url": "https://www.postgresql.org/community/irc/",
+            "desc": "Official PostgreSQL IRC channels for community discussion and support."
+          },
+          {
+            "name": "Discord",
+            "url": "https://discord.gg/bW2hsax8We",
+            "desc": "A Discord server for Postgres with over 6k members"
+          }
+        ]
+      },
+      {
+        "name": "Roadmaps",
+        "tools": [
+          {
+            "name": "PostgreSQL Roadmap",
+            "url": "https://roadmap.sh/postgresql-dba",
+            "desc": "A roadmap providing step wise guide to PostgreSQL."
+          }
+        ]
+      },
+      {
+        "name": "External lists",
+        "tools": [
+          {
+            "name": "Wikipedia admin tools list",
+            "url": "https://en.wikipedia.org/wiki/Comparison_of_database_tools",
+            "desc": "Comparison of database administration tools on Wikipedia"
+          },
+          {
+            "name": "PostgreSQL Wiki GUI tools list",
+            "url": "https://wiki.postgresql.org/wiki/Community_Guide_to_PostgreSQL_GUI_Tools",
+            "desc": "Community Guide to PostgreSQL GUI Tools"
+          },
+          {
+            "name": "PostgreSQL Wiki Foreign Data Wrappers list",
+            "url": "https://wiki.postgresql.org/wiki/Foreign_data_wrappers",
+            "desc": "Foreign data wrappers"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "mvcc-vacuum-02",
+    "title": "Row lock blocks a concurrent UPDATE, then VACUUM (VERBOSE)",
+    "tag": "Real execution — captured terminal session",
+    "postgresql_version": "18.7",
+    "supplied_by": "project owner, captured 2026-12-06",
+    "summary": "Terminal 1 opens a transaction and updates row id=1, then stays open (idle in transaction) — holding that row's lock. Terminal 2 tries to update the same row, blocks waiting for the lock, and is cancelled with Ctrl-C rather than left to wait. VACUUM (VERBOSE) afterwards shows real engine output: 5 dead tuple versions reclaimed, 1 live row remaining.",
+    "caveat": "Blank-prompt rows reproduce the pacing of the real session (switching terminals, waiting) but their exact count is illustrative, not a literal keystroke replay. The one timing fact this capture makes certain is the dependency itself — Terminal 2's UPDATE can only block if Terminal 1's row lock was already held. Whether Terminal 1's COMMIT happened before or after Terminal 2's VACUUM isn't determinable from this capture and doesn't change the lesson either way.",
+    "concurrency_note": "Terminal 1 holds an exclusive row-level lock on id=1 from its UPDATE until its COMMIT — shown as the orange band down Terminal 1's column. Terminal 2's UPDATE on the same row lands inside that window and blocks, shown as the red badge on Terminal 2.",
+    "moments": [
+      {"terminal": "T1", "prompt": "postgres=#", "input": "select * from emp;",
+       "output": " id | sal\n----+-----\n  1 | 100\n(1 row)", "note": "Baseline: one row, sal = 100."},
+      {"terminal": "T2", "prompt": "postgres=#", "input": "select * from emp;",
+       "output": " id | sal\n----+-----\n  1 | 100\n(1 row)", "note": "Same baseline, checked from the other session before either does anything."},
+      {"terminal": "T1", "prompt": "postgres=#", "input": "begin;", "output": "BEGIN"},
+      {"terminal": "T1", "prompt": "postgres=*#", "input": "update emp set sal=200 where id=1;", "output": "UPDATE 1",
+       "note": "Writes a new provisional tuple version and takes a row-level lock on id=1. Because the transaction stays open afterward (idle in transaction), that lock is held — not just for the instant of the UPDATE.",
+       "lock_marker": "start", "lock_label": "Row lock on id=1 held"},
+      {"terminal": "T2", "kind": "blank"},
+      {"terminal": "T2", "kind": "blank"},
+      {"terminal": "T2", "prompt": "postgres=#", "input": "update emp set sal=300 where id=1;",
+       "output": "-- locked\n^C\nCancel request sent\nERROR:  canceling statement due to user request\nCONTEXT:  while updating tuple (0,6) in relation \"emp\"",
+       "note": "Blocks waiting for Terminal 1's row lock on id=1 — this is a real lock wait, not an error, which is why the session just hangs. '-- locked' is the project owner's own note made while waiting; Ctrl-C was then used to interrupt the wait deliberately rather than let it resolve when Terminal 1 committed.",
+       "blocked_marker": true, "blocked_label": "BLOCKED — waiting on Terminal 1's lock on id=1"},
+      {"terminal": "T2", "prompt": "postgres=#", "input": "vacuum (verbose) emp;",
+       "output": "INFO:  vacuuming \"postgres.public.emp\"\nINFO:  finished vacuuming \"postgres.public.emp\": index scans: 0\npages: 0 removed, 1 remain, 1 scanned (100.00% of total), 0 eagerly scanned\ntuples: 5 removed, 1 remain, 0 are dead but not yet removable\nremovable cutoff: 3053, which was 2 XIDs old when operation ended\nnew relfrozenxid: 3052, which is 6 XIDs ahead of previous value\nfrozen: 0 pages from table (0.00% of total) had 0 tuples frozen\nvisibility map: 0 pages set all-visible, 0 pages set all-frozen (0 were all-visible)\nindex scan not needed: 0 pages from table (0.00% of total) had 0 dead item identifiers removed\navg read rate: 0.000 MB/s, avg write rate: 13.658 MB/s\nbuffer usage: 17 hits, 0 reads, 1 dirtied\nWAL usage: 2 records, 1 full page image, 5555 bytes, 0 buffers full\nsystem usage: CPU: user: 0.00 s, system: 0.00 s, elapsed: 0.00 s\nVACUUM",
+       "note": "'tuples: 5 removed, 1 remain' — the accumulated dead tuple versions from this table's update history (including the cancelled attempt's aborted tuple) are reclaimed; only the current live tuple remains. 'avg read rate: 0.000 MB/s' indicates every page VACUUM needed was already cached (0 reads, 17 hits) — no physical I/O was required."},
+      {"terminal": "T1", "kind": "blank"},
+      {"terminal": "T1", "kind": "blank"},
+      {"terminal": "T1", "prompt": "postgres=*#", "input": "commit;", "output": "COMMIT",
+       "note": "The new tuple (sal=200) becomes visible to everyone and the row lock is released. By this point Terminal 2's blocked UPDATE had already been cancelled, so nothing was waiting to resume.",
+       "lock_marker": "end"}
+    ]
+  }
+]

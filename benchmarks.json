@@ -1,0 +1,692 @@
+{
+ "experiment": {
+  "title": "PostgreSQL pg_dump / pg_restore and physical backup timing \u2014 37 GB database",
+  "database_logical_size_label": "37 GB",
+  "environment_note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring.",
+  "collected_at": "2026-12-06"
+ },
+ "logical_backup_runs": [
+  {
+   "id": "logical-01",
+   "title": "37 GB database \u2014 logical backup, format=plain",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "plain",
+    "options": null,
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 161,
+    "output_size_label": "23G",
+    "output_size_bytes": 24696061952,
+    "throughput_bytes_per_second": 246760543,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "logical-02",
+   "title": "37 GB database \u2014 logical backup, format=tar",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "tar",
+    "options": null,
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 239,
+    "output_size_label": "23G",
+    "output_size_bytes": 24696061952,
+    "throughput_bytes_per_second": 166227814,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "logical-03",
+   "title": "37 GB database \u2014 logical backup, format=custom, options=default",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "custom",
+    "options": "default",
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 187,
+    "output_size_label": null,
+    "output_size_bytes": null,
+    "throughput_bytes_per_second": 212451591,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "logical-04",
+   "title": "37 GB database \u2014 logical backup, format=custom, options=Z 0",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "custom",
+    "options": "Z 0",
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 167,
+    "output_size_label": "24G",
+    "output_size_bytes": 25769803776,
+    "throughput_bytes_per_second": 237894895,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "logical-05",
+   "title": "37 GB database \u2014 logical backup, format=custom, options=Z 5",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "custom",
+    "options": "Z 5",
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 184,
+    "output_size_label": "651M",
+    "output_size_bytes": 682622976,
+    "throughput_bytes_per_second": 215915475,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "logical-06",
+   "title": "37 GB database \u2014 logical backup, format=custom, options=Z 9",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "custom",
+    "options": "Z 9",
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 257,
+    "output_size_label": "632M",
+    "output_size_bytes": 662700032,
+    "throughput_bytes_per_second": 154585399,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "logical-07",
+   "title": "37 GB database \u2014 logical backup, format=custom, options=lz4:5",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "custom",
+    "options": "lz4:5",
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 161,
+    "output_size_label": "1200M",
+    "output_size_bytes": 1258291200,
+    "throughput_bytes_per_second": 246760543,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "logical-08",
+   "title": "37 GB database \u2014 logical backup, format=custom, options=gzip:5",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "custom",
+    "options": "gzip:5",
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 188,
+    "output_size_label": "651M",
+    "output_size_bytes": 682622976,
+    "throughput_bytes_per_second": 211321529,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "logical-09",
+   "title": "37 GB database \u2014 logical backup, format=directory, options=j 0",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "directory",
+    "options": "j 0",
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 187,
+    "output_size_label": "650M",
+    "output_size_bytes": 681574400,
+    "throughput_bytes_per_second": 212451591,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "logical-10",
+   "title": "37 GB database \u2014 logical backup, format=directory, options=j 2",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "directory",
+    "options": "j 2",
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 125,
+    "output_size_label": "650M",
+    "output_size_bytes": 681574400,
+    "throughput_bytes_per_second": 317827580,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "logical-11",
+   "title": "37 GB database \u2014 logical backup, format=directory, options=j 4",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "directory",
+    "options": "j 4",
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 120,
+    "output_size_label": "650M",
+    "output_size_bytes": 681574400,
+    "throughput_bytes_per_second": 331070396,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  }
+ ],
+ "physical_backup_runs": [
+  {
+   "id": "physical-01",
+   "title": "37 GB database \u2014 physical backup, format=plain",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "plain",
+    "options": null,
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 165,
+    "output_size_label": "37.1G",
+    "output_size_bytes": 39835821670,
+    "throughput_bytes_per_second": 240778470,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "physical-02",
+   "title": "37 GB database \u2014 physical backup, format=tar",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "tar",
+    "options": null,
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 161,
+    "output_size_label": "37.1G",
+    "output_size_bytes": 39835821670,
+    "throughput_bytes_per_second": 246760543,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "physical-03",
+   "title": "37 GB database \u2014 physical backup, format=zip, options=9",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "zip",
+    "options": "9",
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 2816,
+    "output_size_label": "1989M",
+    "output_size_bytes": 2085617664,
+    "throughput_bytes_per_second": 14108113,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": "approx. 48 minutes"
+   }
+  },
+  {
+   "id": "physical-04",
+   "title": "37 GB database \u2014 physical backup, format=incremental (1)",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "incremental (1)",
+    "options": null,
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 212,
+    "output_size_label": "1229M",
+    "output_size_bytes": 1288699904,
+    "throughput_bytes_per_second": 187398337,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "physical-05",
+   "title": "37 GB database \u2014 physical backup, format=incremental (2)",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "incremental (2)",
+    "options": null,
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 207,
+    "output_size_label": "1229M",
+    "output_size_bytes": 1288699904,
+    "throughput_bytes_per_second": 191924867,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "physical-06",
+   "title": "37 GB database \u2014 physical backup, format=incremental (3)",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "incremental (3)",
+    "options": null,
+    "comparable_backup_format": true
+   },
+   "results": {
+    "duration_seconds": 211,
+    "output_size_label": "1229M",
+    "output_size_bytes": 1288699904,
+    "throughput_bytes_per_second": 188286481,
+    "throughput_basis": "source database size / duration \u2014 a derived figure, not independently measured"
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": null
+   }
+  },
+  {
+   "id": "physical-07",
+   "title": "37 GB database \u2014 physical backup, format=combine",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "combine",
+    "options": null,
+    "comparable_backup_format": false
+   },
+   "results": {
+    "duration_seconds": 162,
+    "output_size_label": null,
+    "output_size_bytes": null,
+    "throughput_bytes_per_second": null,
+    "throughput_basis": null
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": "combines incremental backups into a full backup"
+   }
+  },
+  {
+   "id": "physical-08",
+   "title": "37 GB database \u2014 physical backup, format=restore",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "restore",
+    "options": null,
+    "comparable_backup_format": false
+   },
+   "results": {
+    "duration_seconds": null,
+    "output_size_label": null,
+    "output_size_bytes": null,
+    "throughput_bytes_per_second": null,
+    "throughput_basis": null
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": "duration not recorded for this step \u2014 shown as not measured rather than a true zero"
+   }
+  },
+  {
+   "id": "physical-09",
+   "title": "37 GB database \u2014 physical backup, format=restore + recover",
+   "status": "measured",
+   "classification": "measured",
+   "database": {
+    "logical_size_label": "37 GB",
+    "logical_size_bytes": 39728447488,
+    "postgresql_version": null
+   },
+   "configuration": {
+    "format": "restore + recover",
+    "options": null,
+    "comparable_backup_format": false
+   },
+   "results": {
+    "duration_seconds": 17,
+    "output_size_label": null,
+    "output_size_bytes": null,
+    "throughput_bytes_per_second": null,
+    "throughput_basis": null
+   },
+   "environment": {
+    "hardware": null,
+    "storage": null,
+    "network": null,
+    "note": "Hardware, storage class, network and exact PostgreSQL version were not recorded when these runs were performed. Treat every duration below as specific to that one undisclosed environment \u2014 do not use these numbers to predict performance on different hardware without re-measuring."
+   },
+   "source": {
+    "methodology": "measured (single run, as reported by the project owner)",
+    "collected_at": "2026-12-06",
+    "note": "restore plus recovery/replay step"
+   }
+  }
+ ]
+}

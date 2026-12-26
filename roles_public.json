@@ -1,0 +1,139 @@
+{
+ "roles": {
+  "DBA": {
+   "color": "#0877bd",
+   "light": "#e7f3fc",
+   "desc": "Core database operations, administration and production stability",
+   "items": [
+    [
+     "PostgreSQL administration",
+     "Install, initialize, configure, start/stop and maintain PostgreSQL instances."
+    ],
+    [
+     "SQL and query tuning",
+     "Diagnose SQL performance, execution plans, indexing, locks and workload behavior."
+    ],
+    [
+     "Backup and recovery",
+     "Logical/physical backups, restore validation, WAL archiving and point-in-time recovery."
+    ],
+    [
+     "Replication and HA",
+     "Streaming/logical replication, failover, switchover, Patroni and connection pooling."
+    ],
+    [
+     "Database monitoring",
+     "Observe server health, logs, metrics, sessions, storage and workload signals."
+    ]
+   ]
+  },
+  "DevOps DBA": {
+   "color": "#d68a13",
+   "light": "#fff3dc",
+   "desc": "Automates database provisioning, configuration, change and release lifecycle",
+   "items": [
+    [
+     "Database CI/CD",
+     "Automate database change validation, deployment and rollback workflows."
+    ],
+    [
+     "Git and version control",
+     "Version database scripts, configuration and operational runbooks."
+    ],
+    [
+     "Terraform / Ansible",
+     "Provision infrastructure and apply repeatable database configuration."
+    ],
+    [
+     "Database automation",
+     "Automate routine administration, backups, housekeeping and operational checks."
+    ],
+    [
+     "Database deployments",
+     "Deploy schema/data changes and coordinate database release activities."
+    ]
+   ]
+  },
+  "DevOps": {
+   "color": "#27843a",
+   "light": "#eaf7e9",
+   "desc": "Infrastructure, platform provisioning and application delivery automation",
+   "items": [
+    [
+     "Application CI/CD",
+     "Build and operate application delivery pipelines and release workflows."
+    ],
+    [
+     "Infrastructure as Code",
+     "Define and manage repeatable cloud/network/database infrastructure."
+    ],
+    [
+     "Docker / Kubernetes",
+     "Containerize and orchestrate workloads and database platforms."
+    ],
+    [
+     "Cloud infrastructure",
+     "Provision and operate cloud networking, compute, managed database services and IAM."
+    ],
+    [
+     "Release automation",
+     "Coordinate repeatable releases, deployment orchestration and rollback."
+    ]
+   ]
+  },
+  "SRE": {
+   "color": "#6741b8",
+   "light": "#f0eaff",
+   "desc": "Production service reliability, incident response and measurable operational objectives",
+   "items": [
+    [
+     "SLI / SLO / error budgets",
+     "Define service indicators, reliability objectives and error-budget policies."
+    ],
+    [
+     "Incident management",
+     "Detect, triage, mitigate and coordinate production incidents."
+    ],
+    [
+     "Root cause analysis",
+     "Investigate failures, identify contributing causes and prevent recurrence."
+    ],
+    [
+     "Capacity engineering",
+     "Forecast resource needs and manage performance, headroom and saturation."
+    ],
+    [
+     "Self-healing automation",
+     "Reduce toil and automate safe detection, remediation and recovery."
+    ]
+   ]
+  },
+  "DBRE": {
+   "color": "#1477a8",
+   "light": "#e6f5fb",
+   "desc": "Reliability engineering for database platforms and fleets at production scale",
+   "items": [
+    [
+     "Database platform reliability",
+     "Engineer availability, recoverability, resilience and operational consistency."
+    ],
+    [
+     "Database SLOs",
+     "Define database-specific availability, latency, replication and recovery objectives."
+    ],
+    [
+     "Fleet management",
+     "Standardize and operate multiple clusters/environments as a platform."
+    ],
+    [
+     "HA and resilience",
+     "Design, automate and continuously validate database failover and recovery."
+    ],
+    [
+     "Self-healing database systems",
+     "Build safe automation for detection, remediation and fleet-level recovery."
+    ]
+   ]
+  }
+ }
+}
